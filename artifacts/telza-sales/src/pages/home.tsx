@@ -6,6 +6,7 @@ import {
   X, 
   Menu,
   Linkedin, 
+  Facebook,
   ArrowUpRight, 
   ArrowRight,
   MapPin,
@@ -799,15 +800,28 @@ export default function Home() {
                     <h5 className="text-sm font-bold text-zinc-950">Daikukai Bindah</h5>
                     <p className="text-xs text-rose-600 font-medium">Founder & Systems Specialist</p>
                   </div>
-                  <a
-                    href="https://www.linkedin.com/company/telzasales/?viewAsMember=true"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-8 h-8 rounded-lg bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-rose-600 transition-colors"
-                    aria-label="LinkedIn Profile"
-                  >
-                    <Linkedin className="w-4 h-4" />
-                  </a>
+                  <div className="flex items-center gap-2">
+                    <a
+                      href="https://web.facebook.com/profile.php?id=100072061927304&sk=about"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-8 h-8 rounded-lg bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-blue-600 transition-colors"
+                      aria-label="Facebook Profile"
+                      title="Facebook Profile"
+                    >
+                      <Facebook className="w-4 h-4" />
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/company/telzasales/?viewAsMember=true"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-8 h-8 rounded-lg bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-rose-600 transition-colors"
+                      aria-label="LinkedIn Profile"
+                      title="LinkedIn Company Page"
+                    >
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1174,11 +1188,22 @@ export default function Home() {
               </p>
               <div className="flex items-center gap-3 pt-1">
                 <a
+                  href="https://web.facebook.com/profile.php?id=100072061927304&sk=about"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-xl bg-zinc-50 border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-blue-600 hover:border-blue-200 transition-colors"
+                  aria-label="Facebook Page"
+                  title="Facebook Page"
+                >
+                  <Facebook className="h-4 w-4" />
+                </a>
+                <a
                   href="https://www.linkedin.com/company/telzasales/?viewAsMember=true"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 rounded-xl bg-zinc-50 border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-950 hover:border-zinc-400 transition-colors"
                   aria-label="LinkedIn"
+                  title="LinkedIn Company Page"
                 >
                   <Linkedin className="h-4 w-4" />
                 </a>
@@ -1186,6 +1211,7 @@ export default function Home() {
                   href="mailto:kai@telzasales.com"
                   className="w-9 h-9 rounded-xl bg-zinc-50 border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-950 hover:border-zinc-400 transition-colors"
                   aria-label="Email"
+                  title="Email"
                 >
                   <Mail className="h-4 w-4" />
                 </a>
