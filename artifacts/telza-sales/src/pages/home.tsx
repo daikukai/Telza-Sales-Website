@@ -921,17 +921,17 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Team Member 3: Angelo Del Rosario */}
+            {/* Team Member 3: Tariq Mahmood */}
             <div className="bg-zinc-50 border border-zinc-200/90 rounded-3xl overflow-hidden shadow-xs hover:shadow-md transition-all group">
               <div className="aspect-[3/4] overflow-hidden bg-zinc-200 relative">
                 <img 
                   src="/team-angelo.jpg" 
-                  alt="Angelo Del Rosario - Automations & Workflow Specialist" 
+                  alt="Tariq Mahmood - Automations & Workflow Specialist" 
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
               <div className="p-6 bg-white border-t border-zinc-200/80">
-                <h4 className="text-lg font-bold text-zinc-950">Angelo Del Rosario</h4>
+                <h4 className="text-lg font-bold text-zinc-950">Tariq Mahmood</h4>
                 <p className="text-xs font-semibold text-rose-600 mb-2">Automations & Workflow Specialist</p>
                 <p className="text-xs text-zinc-500 leading-relaxed">
                   Wires your web forms, phone systems, CRM, and team chat together so your business runs smoothly with zero manual admin.
